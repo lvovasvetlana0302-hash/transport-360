@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transport 360 - Logistics & Freight</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #0d1117; color: #c9d1d9; }
+  header { background: #1a2332; padding: 16px 32px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #f97316; }
+  header h1 { color: #f97316; font-size: 1.6rem; }
+  header span { color: #8b949e; font-size: 0.9rem; }
+  .hero { background: linear-gradient(135deg, #1a2332, #0d1117); padding: 60px 32px; text-align: center; }
+  .hero h2 { font-size: 2.2rem; color: #f0f6fc; margin-bottom: 12px; }
+  .hero p { color: #8b949e; font-size: 1.1rem; margin-bottom: 32px; }
+  .btn { background: #f97316; color: #fff; padding: 12px 28px; border: none; border-radius: 8px; font-size: 1rem; cursor: pointer; text-decoration: none; display: inline-block; margin: 6px; }
+  .btn:hover { background: #ea6c0a; }
+  .btn-outline { background: transparent; border: 2px solid #f97316; color: #f97316; }
+  .cards { display: flex; flex-wrap: wrap; gap: 20px; padding: 40px 32px; justify-content: center; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 24px; width: 260px; }
+  .card h3 { color: #f97316; margin-bottom: 10px; }
+  .card p { color: #8b949e; font-size: 0.95rem; line-height: 1.5; }
+  .tariff { background: #161b22; margin: 0 32px 40px; border-radius: 12px; padding: 24px; }
+  .tariff h2 { color: #f0f6fc; margin-bottom: 16px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { background: #1a2332; color: #f97316; padding: 10px; text-align: left; }
+  td { padding: 10px; border-bottom: 1px solid #30363d; color: #c9d1d9; }
+  tr:hover td { background: #1a2332; }
+  footer { background: #1a2332; padding: 20px 32px; text-align: center; color: #8b949e; border-top: 1px solid #30363d; }
+  footer a { color: #f97316; text-decoration: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>&#128666; Transport 360</h1>
+  <span>Грузоперевозки | Маршруты | Тарифы</span>
+</header>
+<div class="hero">
+  <h2>Платформа для автоперевозчиков</h2>
+  <p>Управляйте маршрутами, тарифами и автопарком в одном месте</p>
+  <a href="#tariffs" class="btn">Тарифы</a>
+  <a href="#services" class="btn btn-outline">Услуги</a>
+</div>
+<div class="cards" id="services">
+  <div class="card">
+    <h3>&#128205; Маршруты</h3>
+    <p>Москва и Московская область, межрегиональные рейсы, оптимизация пути</p>
+  </div>
+  <div class="card">
+    <h3>&#128666; Автопарк</h3>
+    <p>Грузовики и Газели. Учёт транспорта, техосмотр, документы водителей</p>
+  </div>
+  <div class="card">
+    <h3>&#128203; Договоры</h3>
+    <p>Шаблоны договоров, актов, накладных для ИП и ООО</p>
+  </div>
+  <div class="card">
+    <h3>&#128176; Расчёт стоимости</h3>
+    <p>Калькулятор тарифов с учётом веса, дистанции и типа груза</p>
+  </div>
+</div>
+<div class="tariff" id="tariffs">
+  <h2>&#128202; Тарифы на перевозку</h2>
+  <table>
+    <tr><th>Направление</th><th>Транспорт</th><th>Стоимость</th><th>Срок</th></tr>
+    <tr><td>Москва — Балашиха</td><td>Газель</td><td>от 3 500 руб</td><td>1 день</td></tr>
+    <tr><td>Москва — МО (до 100 км)</td><td>Газель / 3 т</td><td>от 6 000 руб</td><td>1 день</td></tr>
+    <tr><td>Москва — регионы (300+ км)</td><td>Фура 20 т</td><td>от 25 000 руб</td><td>2-3 дня</td></tr>
+    <tr><td>Межгород (500+ км)</td><td>Фура 20 т</td><td>от 45 000 руб</td><td>3-5 дней</td></tr>
+  </table>
+</div>
+<footer>
+  <p>Transport 360 &copy; 2026 | <a href="https://github.com/lvovasvetlana0302-hash/transport-360">GitHub</a> | Балашиха, МО</p>
+</footer>
+</body>
+</html>
